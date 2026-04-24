@@ -1,0 +1,5 @@
+# Создание структуры папок
+mkdir -p contract_checker/src contract_checker/data/contracts_txt contract_checker/reports
+
+# Переход в папку проекта
+cd contract_checker
